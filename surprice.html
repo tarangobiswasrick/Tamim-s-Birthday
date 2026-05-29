@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Responsive Magical Birthday</title>
+<link rel="icon" type="image/png" href="./icons8-wolf-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html,body{
+  width:100%;
+  overflow-x:hidden;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:
+  radial-gradient(circle at top,#1f0036,#090014,#000);
+  font-family:'Orbitron',sans-serif;
+  position:relative;
+  padding:15px;
+}
+
+/* ===== Animated Stars ===== */
+
+.star{
+  position:absolute;
+  width:2px;
+  height:2px;
+  background:white;
+  border-radius:50%;
+  animation:twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle{
+
+  from{
+    opacity:0.2;
+    transform:scale(0.5);
+  }
+
+  to{
+    opacity:1;
+    transform:scale(1.5);
+  }
+}
+
+/* ===== Main Card ===== */
+
+.orb{
+
+  position:relative;
+
+  width:100%;
+  max-width:900px;
+
+  padding:
+  clamp(35px,6vw,70px)
+  clamp(20px,5vw,45px);
+
+  border-radius:35px;
+
+  background:rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(18px);
+
+  border:1px solid rgba(255,255,255,0.12);
+
+  text-align:center;
+
+  overflow:hidden;
+
+  box-shadow:
+  0 0 25px rgba(255,255,255,0.06),
+  inset 0 0 20px rgba(255,255,255,0.05);
+
+}
+
+/* ===== Rotating Aura ===== */
+
+.orb::before{
+
+  content:"";
+
+  position:absolute;
+
+  width:250%;
+  height:250%;
+
+  top:-75%;
+  left:-75%;
+
+  background:conic-gradient(
+  #9BFF21,
+  #00fff2,
+  #ff00ea,
+  #ff9100,
+  #9BFF21
+  );
+
+  animation:rotate 10s linear infinite;
+
+  z-index:-2;
+}
+
+.orb::after{
+
+  content:"";
+
+  position:absolute;
+
+  inset:3px;
+
+  border-radius:32px;
+
+  background:rgba(7,7,20,0.92);
+
+  z-index:-1;
+}
+
+@keyframes rotate{
+
+  100%{
+    transform:rotate(360deg);
+  }
+}
+
+/* ===== Title ===== */
+
+h1{
+
+  font-size:
+  clamp(2rem,7vw,5rem);
+
+  line-height:1.4;
+
+  color:white;
+
+  margin-bottom:25px;
+
+  word-wrap:break-word;
+
+  animation:textGlow 3s infinite alternate;
+}
+
+/* ===== Name Effect ===== */
+
+.name{
+
+  background:linear-gradient(
+  90deg,
+  #9BFF21,
+  #00fff2,
+  #ff00ea,
+  #ff9100
+  );
+
+  background-size:300%;
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+
+  animation:gradientMove 5s linear infinite;
+}
+
+/* ===== Bunny ===== */
+
+.bunny{
+
+  display:inline-block;
+
+  animation:jump 2s infinite;
+}
+
+/* ===== Message ===== */
+
+p{
+
+  color:#e5e5e5;
+
+  font-size:
+  clamp(1rem,2.8vw,1.5rem);
+
+  line-height:1.9;
+
+  max-width:700px;
+
+  margin:auto;
+
+  animation:fade 2s ease;
+}
+
+/* ===== Floating Rings ===== */
+
+.ring{
+
+  position:absolute;
+
+  border:2px solid rgba(255,255,255,0.08);
+
+  border-radius:50%;
+
+  animation:ringMove 10s linear infinite;
+}
+
+@keyframes ringMove{
+
+  0%{
+    transform:scale(0.4) rotate(0deg);
+    opacity:0;
+  }
+
+  50%{
+    opacity:0.35;
+  }
+
+  100%{
+    transform:scale(2.1) rotate(360deg);
+    opacity:0;
+  }
+}
+
+/* ===== Animations ===== */
+
+@keyframes gradientMove{
+
+  100%{
+    background-position:300%;
+  }
+}
+
+@keyframes textGlow{
+
+  from{
+    text-shadow:
+    0 0 10px #9BFF21,
+    0 0 20px #00fff2;
+  }
+
+  to{
+    text-shadow:
+    0 0 20px #ff00ea,
+    0 0 35px #ff9100;
+  }
+}
+
+@keyframes jump{
+
+  0%,100%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-12px);
+  }
+}
+
+@keyframes fade{
+
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+/* ===== Tablet ===== */
+
+@media(max-width:768px){
+
+  .orb{
+
+    border-radius:28px;
+  }
+
+  p{
+
+    line-height:1.7;
+  }
+
+}
+
+/* ===== Mobile ===== */
+
+@media(max-width:480px){
+
+  body{
+
+    padding:10px;
+  }
+
+  .orb{
+
+    border-radius:24px;
+
+    padding:35px 18px;
+  }
+
+  h1{
+
+    line-height:1.5;
+  }
+
+  p{
+
+    font-size:0.95rem;
+
+    line-height:1.6;
+  }
+
+}
+
+/* ===== Extra Small Devices ===== */
+
+@media(max-width:320px){
+
+  h1{
+
+    font-size:1.7rem;
+  }
+
+  p{
+
+    font-size:0.85rem;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Main Card -->
+
+<div class="orb">
+
+  <h1>
+    🎉 Happy Birthday
+    <span class="name">
+      Tasif Tayan
+    </span>
+
+    <span class="bunny">
+      🐰
+    </span>
+  </h1>
+
+  <p>
+    ✨ Wishing you endless happiness,
+    magical memories, success,
+    laughter, beautiful moments,
+    and a future filled with love,
+    dreams, lights, and celebration forever 🎂🎊
+  </p>
+
+</div>
+
+<script>
+
+/* ===== Generate Stars ===== */
+
+for(let i=0;i<100;i++){
+
+  const star=document.createElement("div");
+
+  star.className="star";
+
+  star.style.left=
+  Math.random()*100+"vw";
+
+  star.style.top=
+  Math.random()*100+"vh";
+
+  star.style.animationDuration=
+  (Math.random()*3+2)+"s";
+
+  star.style.opacity=
+  Math.random();
+
+  document.body.appendChild(star);
+}
+
+/* ===== Generate Rings ===== */
+
+for(let i=0;i<6;i++){
+
+  const ring=document.createElement("div");
+
+  ring.className="ring";
+
+  const size=
+  Math.random()*250+120;
+
+  ring.style.width=size+"px";
+
+  ring.style.height=size+"px";
+
+  ring.style.left=
+  Math.random()*100+"vw";
+
+  ring.style.top=
+  Math.random()*100+"vh";
+
+  ring.style.animationDuration=
+  (Math.random()*8+5)+"s";
+
+  document.body.appendChild(ring);
+}
+
+/* ===== Cursor Glow (Desktop Only) ===== */
+
+if(window.innerWidth > 768){
+
+  document.addEventListener(
+    "mousemove",
+    (e)=>{
+
+    const dot=document.createElement("div");
+
+    dot.style.position="fixed";
+
+    dot.style.left=e.clientX+"px";
+
+    dot.style.top=e.clientY+"px";
+
+    dot.style.width="12px";
+
+    dot.style.height="12px";
+
+    dot.style.borderRadius="50%";
+
+    dot.style.pointerEvents="none";
+
+    dot.style.background=
+    `hsl(${Math.random()*360},100%,60%)`;
+
+    dot.style.boxShadow=
+    `0 0 20px hsl(${Math.random()*360},100%,60%)`;
+
+    dot.style.transform=
+    "translate(-50%,-50%)";
+
+    dot.style.zIndex="9999";
+
+    document.body.appendChild(dot);
+
+    setTimeout(()=>{
+      dot.remove();
+    },300);
+
+  });
+
+}
+
+</script>
+
+</body>
+</html>

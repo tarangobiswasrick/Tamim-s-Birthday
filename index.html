@@ -1,0 +1,2702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+  <title>Happy Birthday Tamim Molla </title>
+
+   <link rel="icon" type="image/png" href="./icons8-wolf-64.png">
+   <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+
+  <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <a href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"></a>
+<script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: "Plus Jakarta Sans", sans-serif;
+    }
+
+    .Carousel{
+      height: 600px;
+    }
+
+
+     *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+    }
+
+    /* Navbar */
+    nav{
+      background:#ff00cc;
+      padding:15px 40px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    /* Logo */
+    .logo{
+      color:white;
+      font-size:24px;
+      font-weight:bold;
+    }
+
+    /* Menu */
+    .menu{
+      display:flex;
+      gap:25px;
+    }
+
+    .menu a{
+      color:white;
+      text-decoration:none;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    .menu a:hover{
+      color:yellow;
+    }
+
+    /* Mobile */
+    @media(max-width:768px){
+      nav{
+        flex-direction:column;
+        gap:15px;
+      }
+
+      .menu{
+        flex-direction:column;
+        align-items:center;
+      }
+    }
+
+
+     /* Social Icons */
+    .social-icons{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+    }
+
+    .social-icons a{
+      width:45px;
+      height:45px;
+    
+      border-radius:50%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:20px;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    .social-icons a:hover{
+     
+      transform:translateY(-5px);
+    }
+  </style>
+
+  <link rel="icon" type="image/png" href="asset/redux.png"> 
+</head>
+
+<body class="bg-[#FFFEFA]">
+
+   <!-- Navbar -->
+<!-- ================= NAVBAR ================= -->
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar flex items-center justify-between px-6 py-4 text-white">
+
+  <!-- LEFT -->
+  <div class="logo font-bold text-lg">
+    🎇🎂 30-May, Happy Birthday Tasif Tayan 🎆🎈🥀🎊🎁
+  </div>
+
+  <!-- MIDDLE (LIVE TIME) -->
+  <div id="navDateTime" class="text-sm md:text-base font-semibold"></div>
+
+  <!-- RIGHT MENU -->
+  <div class="menu flex gap-6">
+    <a href="index.html">Home</a>
+    <a href="birthday.html">Birth Day</a>
+  </div>
+
+  <!-- ================= STYLE ================= -->
+  <style>
+
+    .navbar{
+      background:#ff00b7;
+      position:relative;
+      overflow:hidden;
+      transition:0.3s ease;
+    }
+
+    /* glowing moving background */
+    .navbar::before{
+      content:"";
+      position:absolute;
+      inset:-50%;
+      background:radial-gradient(circle, rgba(255,255,255,0.15), transparent 60%);
+      animation:glowMove 6s linear infinite;
+    }
+
+    .logo, .menu a, #navDateTime{
+      position:relative;
+      z-index:2;
+    }
+
+    .menu a{
+      transition:0.3s ease;
+      position:relative;
+    }
+
+    .menu a::after{
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-4px;
+      width:0%;
+      height:2px;
+      background:white;
+      transition:0.3s ease;
+    }
+
+    .menu a:hover::after{
+      width:100%;
+    }
+
+    .menu a:hover{
+      transform:translateY(-3px);
+      text-shadow:0 0 10px rgba(255,255,255,0.8);
+    }
+
+    .logo{
+      transition:0.3s ease;
+      cursor:pointer;
+    }
+
+    .logo:hover{
+      transform:scale(1.05);
+      text-shadow:0 0 20px rgba(255,255,255,0.7);
+    }
+
+    @keyframes glowMove{
+      0%{transform:rotate(0deg);}
+      100%{transform:rotate(360deg);}
+    }
+
+  </style>
+
+  <!-- ================= SCRIPT ================= -->
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const timeBox = document.getElementById("navDateTime");
+
+  // =========================
+  // PROPER FORMAT CLOCK
+  // =========================
+  function updateTime() {
+
+    const now = new Date();
+
+    // 👉 Proper date format
+    const date = now.toLocaleDateString("en-GB", {
+      weekday: "short",
+      year: "numeric",
+      month: "short",
+      day: "2-digit"
+    });
+
+    // 👉 Proper time format
+    const time = now.toLocaleTimeString("en-US", {
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hour12: true
+    });
+
+    timeBox.textContent = `📅 ${date} | ⏰ ${time}`;
+  }
+
+  // first load
+  updateTime();
+
+  // live update every 1 second (smooth & correct)
+  setInterval(updateTime, 1000);
+
+});
+
+</script>
+
+</nav>
+
+
+
+<!-- ================= BIRTHDAY ================= -->
+<!-- ================= BIRTHDAY SECTION ================= -->
+<section class="py-20 bg-white overflow-hidden">
+
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Heading -->
+    <div class="text-center mb-14 birthday-header">
+
+      <h4 class="text-[#ff00b7] font-bold tracking-widest mb-3">
+        🎊 শুভ জন্মদিন 🎂✨ তোমার প্রতিটি দিন হোক আনন্দে ভরা, আর ভবিষ্যৎ হোক আরও উজ্জ্বল 🌟
+      </h4>
+
+      <h2 class="text-3xl text-[#03FF0B] sm:text-4xl font-bold">
+        🎈 Happy Birthday 🎂🎁 May your day be filled with love, joy & endless happiness 💖🥀
+      </h2>
+
+    </div>
+
+    <!-- Cards -->
+    <div class="flex flex-col lg:flex-row gap-10 items-center border border-[#ff00b7] rounded-2xl p-8">
+
+      <!-- Left Video -->
+      <div class="w-full lg:w-1/2 flex flex-col items-center birthday-card">
+
+        <video class="birthday-video w-full rounded-xl" controls>
+          <source src="./gitter.mp4" type="video/mp4">
+        </video>
+
+        <h6 class="text-gray-500 mt-3">Birthday Tune</h6>
+
+      </div>
+
+      <!-- Right Video -->
+      <!-- <div class="w-full lg:w-1/2 flex flex-col items-center birthday-card">
+        <video class="birthday-video w-full rounded-xl" controls>
+          <source src="./gazal.mp4" type="video/mp4">
+        </video>
+        <h6 class="text-gray-500 mt-3 mb-2">Holy Tune</h6>
+      </div> -->
+
+
+    
+<!-- YouTube Video Card -->
+<div class="w-full lg:w-1/2 group overflow-hidden rounded-2xl transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl birthday-card">
+
+  <!-- Responsive Video Wrapper -->
+  <div class="relative w-full aspect-video overflow-hidden rounded-2xl">
+
+    <iframe
+      class="absolute top-0 left-0 w-full h-full rounded-2xl transition-transform duration-500 group-hover:scale-105"
+      
+      src="https://www.youtube.com/embed/ln3jLZHvfzo?autoplay=0&mute=0&controls=1&rel=0&modestbranding=1"
+
+      title="YouTube video player"
+
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+
+      referrerpolicy="strict-origin-when-cross-origin"
+
+      allowfullscreen>
+    </iframe>
+
+  </div>
+
+  <!-- Video Title -->
+  <h6 class="text-gray-400 mt-4 mb-2 text-center tracking-wide">
+    Holy Tune
+  </h6>
+
+</div>
+
+
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= JS ================= -->
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const section = document.querySelector("section");
+  const videos = section.querySelectorAll(".birthday-video");
+  const header = section.querySelector(".birthday-header");
+
+  // =========================
+  // VIDEO HOVER EFFECT
+  // =========================
+  videos.forEach(video => {
+
+    video.style.transition = "0.4s ease";
+
+    video.addEventListener("mouseenter", () => {
+
+      video.style.transform = "scale(1.04)";
+      video.style.boxShadow = "0 20px 45px rgba(255,0,183,0.25)";
+      video.style.filter = "brightness(1.08)";
+
+    });
+
+    video.addEventListener("mouseleave", () => {
+
+      video.style.transform = "scale(1)";
+      video.style.boxShadow = "none";
+      video.style.filter = "brightness(1)";
+
+    });
+
+  });
+
+  // =========================
+  // SCROLL REVEAL (CLEAN)
+  // =========================
+  const items = section.querySelectorAll("h2, h4, video, h6, div");
+
+  items.forEach((el, i) => {
+
+    el.style.opacity = "0";
+    el.style.transform = "translateY(30px)";
+    el.style.transition = "0.7s ease";
+
+    setTimeout(() => {
+      el.style.opacity = "1";
+      el.style.transform = "translateY(0)";
+    }, i * 120);
+
+  });
+
+  // =========================
+  // HEADER GLOW PULSE
+  // =========================
+  let glow = false;
+
+  setInterval(() => {
+
+    if (!header) return;
+
+    glow = !glow;
+
+    header.style.textShadow = glow
+      ? "0 0 20px rgba(255,0,183,0.5), 0 0 35px rgba(0,255,0,0.3)"
+      : "none";
+
+  }, 2000);
+
+});
+
+</script>
+
+<!-- ================= CSS ================= -->
+<style>
+
+.birthday-video {
+  cursor: pointer;
+  border-radius: 16px;
+  transition: 0.4s ease;
+}
+
+</style>
+
+
+<!-- ================= HERO ================= -->
+<!-- ================= HERO ================= -->
+<section class="bg-[url('asset/Hero-bg.png')] bg-cover bg-center py-16 overflow-hidden">
+
+  <div class="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-10">
+
+    <!-- Content -->
+    <div class="lg:w-1/2 text-center lg:text-left">
+
+      <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-6 hero-title">
+
+        <span class="text-[#ff00b7]">Pose</span>
+        <span class="text-[#c200f7]">King</span>
+
+        <br><br>
+
+        <span class="text-[#c200f7]">Tasif</span>
+        <span class="text-[#ff00b7]">Tayan</span>
+        <span class="text-[#9BFF21]">(🐰)</span>
+
+      </h1>
+
+      <p class="text-gray-500 mb-8">
+        যুগ যুগান্ত সঞ্চিত ব্যথা ঘোষিয়াছে অভিযান,<br>
+        ফেনাইয়া উঠে বঞ্চিত বুকে পুঞ্জিত অভিমান!
+        <span class="text-[#FF0303]"> -Rick. </span>🪶
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+
+        <button class="px-8 py-3 rounded-full bg-[#872BFF] text-white font-semibold shadow-lg hover:bg-white hover:text-black border border-[#ff00b7] transition">
+          <a href="https://www.facebook.com/share/r/18vozLNcxv/" target="_blank">Explore More</a>
+        </button>
+
+        <button class="px-8 py-3 rounded-full bg-white text-black font-semibold border border-[#ff00b7] hover:bg-[#c200f7] hover:text-white transition">
+          <a href="https://www.tiktok.com/@picci.tayan__345?_r=1&_t=ZS-96MZUgAYV9R" target="_blank">Send Message</a>
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- Image -->
+    <div class="lg:w-1/2 flex justify-center items-center">
+      <img
+        src="./white.jpg"
+        alt="profile"
+        class="hero-img rounded-2xl max-w-sm w-full"
+      >
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= JS ================= -->
+<script>
+
+document.addEventListener("DOMContentLoaded", () => {
+
+  const hero = document.querySelector("section");
+  const title = document.querySelector(".hero-title");
+  const img = document.querySelector(".hero-img");
+
+  if (!hero || !title || !img) return;
+
+  // =========================
+  // IMAGE HOVER EFFECT
+  // =========================
+  img.style.transition = "0.4s ease";
+
+  img.addEventListener("mouseenter", () => {
+
+    img.style.transform = "scale(1.06) rotate(1deg)";
+    img.style.boxShadow = "0 20px 40px rgba(255,0,183,0.25)";
+    img.style.filter = "brightness(1.08)";
+
+  });
+
+  img.addEventListener("mouseleave", () => {
+
+    img.style.transform = "scale(1)";
+    img.style.boxShadow = "none";
+    img.style.filter = "brightness(1)";
+
+  });
+
+  // =========================
+  // TITLE HOVER EFFECT
+  // =========================
+  title.style.transition = "0.4s ease";
+
+  title.addEventListener("mouseenter", () => {
+
+    title.style.transform = "translateY(-6px)";
+    title.style.textShadow =
+      "0 0 18px rgba(255,0,183,0.6), 0 0 30px rgba(130,0,255,0.4)";
+
+  });
+
+  title.addEventListener("mouseleave", () => {
+
+    title.style.transform = "translateY(0)";
+    title.style.textShadow = "none";
+
+  });
+
+});
+
+</script>
+
+
+
+
+
+
+
+<!-- ================= SKILLS ================= -->
+<section class="py-20">
+  <div class="max-w-7xl mx-auto px-4">
+
+ <div class="text-center mb-14 group transition-all duration-500 hover:scale-105">
+
+  <!-- Subtitle -->
+  <h4 class="text-[#ff00b7] font-bold tracking-widest mb-3 
+             transition-all duration-300 
+             group-hover:tracking-[0.4em] group-hover:text-[#27F5A6]">
+    About
+  </h4>
+
+  <!-- Title -->
+  <h2 class="text-3xl sm:text-4xl font-bold text-[#27F5A6] 
+             transition-all duration-500 
+             group-hover:text-pink-500 group-hover:drop-shadow-lg group-hover:scale-110">
+    That Power My Mind
+  </h2>
+
+</div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Skill Card -->
+  <div class="flex justify-center items-center min-h-screen bg-gray-100 p-4">
+
+  <div class="relative group w-full max-w-md rounded-3xl overflow-hidden p-[2px] 
+              bg-gradient-to-r from-pink-500 via-yellow-400 to-pink-500 
+              shadow-2xl transition-all duration-500 hover:scale-105">
+
+    <!-- Glow Effect -->
+    <div class="absolute inset-0 bg-gradient-to-r from-pink-500 via-yellow-300 to-pink-500 
+                blur-2xl opacity-40 group-hover:opacity-70 transition duration-500">
+    </div>
+
+    <!-- Card -->
+ <div class="relative group w-full max-w-md bg-white/90 backdrop-blur-xl rounded-3xl p-5 md:p-6 text-center 
+            shadow-2xl transition-all duration-500 
+            hover:scale-105 hover:shadow-pink-300/40">
+
+  <!-- Video -->
+  <div class="overflow-hidden rounded-2xl">
+
+    <iframe
+      class="w-full max-w-[320px] h-[340px] md:h-[500px] rounded-2xl 
+             transition-all duration-500 group-hover:scale-105"
+      src="https://www.youtube.com/embed/pGbbtR0Gst4?si=_hSXC4jZ44W3tjd_"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+
+  </div>
+
+  <!-- Title -->
+  <h3 class="text-2xl md:text-3xl font-bold mt-5 mb-3 text-gray-800 
+             transition-all duration-300 
+             group-hover:text-pink-500 group-hover:scale-110 group-hover:tracking-wide">
+    Game
+  </h3>
+
+  <!-- Description -->
+  <p class="text-gray-600 text-sm md:text-base mb-5 
+            transition-all duration-300 
+            group-hover:text-gray-900 group-hover:italic group-hover:tracking-wider">
+    Free Fire is my addiction.
+  </p>
+
+  <!-- Button -->
+  <a href="https://youtube.com/shorts/3AoH0SvcMuM?si=OrlWb93J1dsL0SDZ"
+     target="_blank"
+     class="inline-block px-6 py-3 rounded-full 
+            bg-gradient-to-r from-pink-500 to-yellow-400 
+            text-white font-semibold shadow-lg 
+            transition-all duration-300 
+            hover:scale-110 hover:shadow-pink-400/50 hover:tracking-widest">
+    Explore More
+  </a>
+
+</div>
+  </div>
+
+</div>
+<div class="relative group w-full max-w-md bg-white/90 backdrop-blur-xl rounded-3xl p-5 md:p-6 text-center 
+            shadow-2xl transition-all duration-500 
+            hover:scale-105 hover:shadow-pink-300/40">
+
+  <!-- Facebook Post -->
+  <div class="overflow-hidden rounded-2xl flex justify-center">
+
+    <iframe
+      class="w-full max-w-[320px] h-[450px] md:h-[550px] rounded-2xl 
+             transition-all duration-500 group-hover:scale-105"
+      src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Ftasif.tayan%2Fposts%2Fpfbid029nh6NoG7VEkwg8RDk8KpgAbJyEsfTKgfZQHyGxsfKWJXo9uMMtUA3VHEz2qNgaYal&show_text=true&width=500"
+      style="border:none;overflow:hidden"
+      scrolling="no"
+      frameborder="0"
+      allowfullscreen="true"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+    </iframe>
+
+  </div>
+
+  <!-- Title -->
+  <h3 class="text-2xl md:text-3xl font-bold mt-5 mb-3 text-gray-800 
+             transition-all duration-300 
+             group-hover:text-pink-500 group-hover:scale-110 group-hover:tracking-wide">
+    Photography
+  </h3>
+
+  <!-- Description -->
+  <p class="text-gray-600 text-sm md:text-base mb-5 
+            transition-all duration-300 
+            group-hover:text-gray-900 group-hover:italic group-hover:tracking-wider">
+    I like photography.
+  </p>
+
+  <!-- Button -->
+  <a href="https://www.facebook.com/share/r/1Dh2Mm6Nk6/"
+     target="_blank"
+     class="inline-block px-6 py-3 rounded-full 
+            bg-gradient-to-r from-pink-500 to-yellow-400 
+            text-white font-semibold shadow-lg 
+            transition-all duration-300 
+            hover:scale-110 hover:shadow-pink-400/50 hover:tracking-widest">
+    Explore More
+  </a>
+
+</div>
+
+   <div class="flex justify-center items-center min-h-screen bg-gray-100 p-4">
+
+  <div class="relative group w-full max-w-md rounded-3xl overflow-hidden p-[2px] 
+              bg-gradient-to-r from-pink-500 via-yellow-400 to-pink-500 
+              shadow-2xl transition-all duration-500 hover:scale-105">
+
+    <!-- Glow Effect -->
+    <div class="absolute inset-0 bg-gradient-to-r from-pink-500 via-yellow-300 to-pink-500 
+                blur-2xl opacity-40 group-hover:opacity-70 transition duration-500">
+    </div>
+
+    <!-- Card -->
+  <div class="relative group bg-white/90 backdrop-blur-xl rounded-3xl p-5 md:p-6 text-center 
+            shadow-2xl transition-all duration-500 
+            hover:scale-105 hover:shadow-pink-300/40">
+
+  <!-- Facebook Video -->
+  <div class="overflow-hidden rounded-2xl flex justify-center">
+
+    <iframe
+      class="w-full max-w-[320px] h-[340px] md:h-[500px] rounded-2xl 
+             transition-all duration-500 group-hover:scale-105"
+      src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1003834398483408%2F&show_text=false&width=267&t=0"
+      style="border:none;overflow:hidden"
+      scrolling="no"
+      frameborder="0"
+      allowfullscreen="true"
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+    </iframe>
+
+  </div>
+
+  <!-- Title -->
+  <h3 class="text-2xl md:text-3xl font-bold mt-5 mb-3 text-gray-800 
+             transition-all duration-300 
+             group-hover:text-pink-500 group-hover:scale-110 group-hover:tracking-wide">
+    Song
+  </h3>
+
+  <!-- Description -->
+  <p class="text-gray-600 text-sm md:text-base mb-5 
+            transition-all duration-300 
+            group-hover:text-gray-900 group-hover:italic group-hover:tracking-wider">
+    Music is my emotion.
+  </p>
+
+  <!-- Button -->
+  <a href="https://www.facebook.com/share/r/1CcYUgmMum/"
+     target="_blank"
+     class="inline-block px-6 py-3 rounded-full 
+            bg-gradient-to-r from-pink-500 to-yellow-400 
+            text-white font-semibold shadow-lg 
+            transition-all duration-300 
+            hover:scale-110 hover:shadow-pink-400/50 hover:tracking-widest">
+    Explore More
+  </a>
+
+</div>
+  </div>
+
+</div>
+
+    <div class="relative group w-full max-w-md rounded-3xl overflow-hidden p-[2px] 
+            bg-gradient-to-r from-pink-500 via-yellow-400 to-pink-500 
+            shadow-2xl transition-all duration-500 hover:scale-105">
+
+  <!-- Glow Effect -->
+  <div class="absolute inset-0 bg-gradient-to-r from-pink-500 via-yellow-300 to-pink-500 
+              blur-2xl opacity-40 group-hover:opacity-80 transition duration-500 animate-pulse">
+  </div>
+
+  <!-- Card -->
+  <div class="relative bg-white/90 backdrop-blur-xl rounded-3xl p-5 md:p-6 text-center z-10">
+
+    <!-- Nature Video -->
+    <div class="overflow-hidden rounded-2xl">
+
+      <iframe
+         class="w-full max-w-[320px] h-[350px] md:h-[500px] rounded-2xl 
+               transition-all duration-500 group-hover:scale-105"
+        src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1606464830642356%2F&show_text=false&width=560&t=0"
+        style="border:none;overflow:hidden"
+        scrolling="no"
+        frameborder="0"
+        allowfullscreen="true"
+        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+      </iframe>
+
+    </div>
+
+    <!-- Title -->
+    <h3 class="text-2xl md:text-3xl font-bold mt-5 mb-3 text-gray-800 
+               transition duration-300 group-hover:text-pink-500">
+      Nature
+    </h3>
+
+    <!-- Description -->
+    <p class="text-gray-600 text-sm md:text-base mb-5">
+      Nature is the peace of my soul.
+    </p>
+
+    <!-- Button -->
+    <a href="https://www.facebook.com/share/p/1ENnY8EdUw/"
+       target="_blank"
+       class="inline-block px-6 py-3 rounded-full 
+              bg-gradient-to-r from-pink-500 to-yellow-400 
+              text-white font-semibold shadow-lg 
+              hover:shadow-pink-400/50 
+              hover:scale-110 transition duration-300">
+      Explore More
+    </a>
+
+  </div>
+</div>
+
+    <div class="relative group w-full max-w-md rounded-3xl overflow-hidden p-[2px] 
+            bg-gradient-to-r from-pink-500 via-yellow-400 to-pink-500 
+            shadow-2xl transition-all duration-500 hover:scale-105">
+
+  <!-- Animated Glow Effect -->
+  <div class="absolute inset-0 bg-gradient-to-r from-pink-500 via-yellow-300 to-pink-500 
+              blur-2xl opacity-40 group-hover:opacity-80 transition duration-500 animate-pulse">
+  </div>
+
+  <!-- Card -->
+  <div class="relative bg-white/90 backdrop-blur-xl rounded-3xl p-5 md:p-6 text-center z-10">
+
+    <!-- Facebook Reel -->
+    <div class="overflow-hidden rounded-2xl flex justify-center">
+      
+      <iframe
+        class="w-full max-w-[320px] h-[350px] md:h-[500px] rounded-2xl 
+               transition-all duration-500 group-hover:scale-105"
+        src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F694545689567473%2F&show_text=false&width=267&t=0"
+        style="border:none;overflow:hidden"
+        scrolling="no"
+        frameborder="0"
+        allowfullscreen="true"
+        allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+      </iframe>
+
+    </div>
+
+    <!-- Title -->
+    <h3 class="text-2xl md:text-3xl font-bold mt-5 mb-3 text-gray-800 
+               transition duration-300 group-hover:text-pink-500">
+      Emotion
+    </h3>
+
+    <!-- Description -->
+    <p class="text-gray-600 text-sm md:text-base mb-5">
+      I love my Free Fire Team.
+    </p>
+
+    <!-- Button -->
+    <a href="https://youtube.com/shorts/-MuLuZw9Juk?si=MKvxFQEx_xdhQykE"
+       target="_blank"
+       class="inline-block px-6 py-3 rounded-full 
+              bg-gradient-to-r from-pink-500 to-yellow-400 
+              text-white font-semibold shadow-lg 
+              hover:shadow-pink-400/50 
+              hover:scale-110 transition duration-300">
+      Explore More
+    </a>
+
+  </div>
+</div>
+
+   <div class="flex justify-center items-center min-h-screen bg-gray-100 p-4">
+
+  <div class="relative group w-full max-w-md rounded-3xl overflow-hidden p-[2px] 
+              bg-gradient-to-r from-pink-500 via-yellow-400 to-pink-500 
+              shadow-2xl transition-all duration-500 hover:scale-105">
+
+    <!-- Glow Effect -->
+    <div class="absolute inset-0 bg-gradient-to-r from-pink-500 via-yellow-300 to-pink-500 
+                blur-2xl opacity-40 group-hover:opacity-70 transition duration-500">
+    </div>
+
+    <!-- Card -->
+<div class="relative group bg-white/90 backdrop-blur-xl rounded-3xl p-5 md:p-6 text-center shadow-2xl 
+            transition-all duration-500 hover:scale-105 hover:shadow-pink-300/40">
+
+  <!-- Image -->
+  <div class="overflow-hidden rounded-2xl flex justify-center">
+
+    <img 
+      src="dressin-tabil.jpg"
+      alt="Memory"
+      class="w-full max-w-[320px] h-[350px] md:h-[500px] object-cover rounded-2xl 
+             transition-all duration-500 group-hover:scale-110 group-hover:brightness-110">
+    
+  </div>
+
+  <!-- Title -->
+  <h3 class="text-2xl md:text-3xl font-bold mt-5 mb-3 text-gray-800 
+             transition-all duration-300 
+             group-hover:text-pink-500 group-hover:scale-110 group-hover:tracking-wide">
+    Memory
+  </h3>
+
+  <!-- Description -->
+  <p class="text-gray-600 text-sm md:text-base mb-5 
+            transition-all duration-300 
+            group-hover:text-gray-900 group-hover:tracking-wider group-hover:italic">
+    I miss my glorious Childhood!
+  </p>
+
+  <!-- Button -->
+  <a href="https://www.facebook.com/share/r/18P2vU2mTK/"
+     target="_blank"
+     class="inline-block px-6 py-3 rounded-full 
+            bg-gradient-to-r from-pink-500 to-yellow-400 
+            text-white font-semibold shadow-lg 
+            transition-all duration-300 
+            hover:scale-110 hover:shadow-pink-400/50 hover:tracking-widest">
+    Explore More
+  </a>
+
+</div>
+  </div>
+
+</div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="text-center mb-14">
+      <h4 class="text-[#ff00b7] font-bold tracking-widest mb-3">Me</h4>
+      <h2 class="text-3xl text-[#FFF700] sm:text-4xl font-bold">Videos</h2>
+    </div>
+
+    <!-- Project Card -->
+    <div class="flex flex-col lg:flex-row gap-10 items-center border border-[#ff00b7] rounded-2xl p-8 mb-12 text-center items-center justify-center">
+    
+
+        <video class="magic-hover w-full lg:w-1/4 rounded-xl" width="320" controls class="w-full lg:w-1/4 rounded-xl  " width="320" height="" controls>
+  <source src="./video_white-shart.mp4" type="video/mp4">
+  <!-- <source src="movie.ogg" type="video/ogg"> -->
+</video>
+
+<div>
+        <h3 class=" text-[#ff00b7] text-3xl font-bold mb-3">Magic</Legend></h3>
+        <p class="text-gray-500 mb-3">legend</p>
+        <p class="text-gray-600 mb-6">
+         Nights without Game kill me.😮‍💨
+                <br>  My Life My Rule ❤️‍🩹
+                 <br> Free Fire Lover🫣
+               <br> 0󰣐　0󰤖　0󰤗　0󰤘　0󰤭　
+
+                      <br>   🚭⚔️
+
+        </p>
+        <button class="px-6 py-3 rounded-full bg-[#872BFF] text-white font-semibold hover:bg-white hover:text-black border border-[#ff00b7] transition">
+         <a href="./magic.html" target="_blank">View More</a>
+        </button>
+</div>
+
+<video  class="magic-hover w-full lg:w-1/4 rounded-xl" controls class="w-full lg:w-1/4 rounded-xl  "  controls>
+  <source src="./video_black-shart.mp4" type="video/mp4">
+  <!-- <source src="movie.ogg" type="video/ogg"> -->
+
+</video>
+
+    </div>
+
+  </div>
+
+
+  <!-- js -->
+
+  <script>
+
+  const magicVideos = document.querySelectorAll(".magic-hover");
+
+  magicVideos.forEach(video => {
+
+    // smooth transition
+    video.style.transition = "all 0.45s ease";
+
+    video.addEventListener("mouseenter", () => {
+
+      video.style.transform = "translateY(-8px) scale(1.02)";
+      video.style.boxShadow = "0 20px 45px rgba(255,0,183,0.28)";
+      video.style.filter = "brightness(1.08) saturate(1.1)";
+
+    });
+
+    video.addEventListener("mouseleave", () => {
+
+      video.style.transform = "translateY(0px) scale(1)";
+      video.style.boxShadow = "0 0 0 rgba(0,0,0,0)";
+      video.style.filter = "brightness(1) saturate(1)";
+
+    });
+
+  });
+
+</script>
+</section>
+
+
+
+<!-- ================= EXPERIENCE ================= -->
+<!-- <section class="py-20">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="text-center mb-14">
+      <h4 class="text-[#ff00b7] font-bold tracking-widest mb-3">MEMORY</h4>
+      <h2 class="text-3xl text-[#00FF48] sm:text-4xl font-bold">My Picture of Some Moments</h2>
+    </div>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-8 mb-12">
+      <div class="p-6 bg-white shadow rounded-xl"><img src="./optic.jpg"></div>
+      <div class="p-6 bg-white shadow rounded-xl"><img src="./shelloun.jpg"></div>
+      <div class="p-6 bg-white shadow rounded-xl"><img src="./college.jpg"></div>
+      <div class="p-6 bg-white shadow rounded-xl"><img src="tree.jpg"></div>
+      <div class="p-6 bg-white shadow rounded-xl"><img src="./panjabi.jpg"></div>
+      <div class="p-6 bg-white shadow rounded-xl"><img src="./road musk.jpg"></div>
+      <div class="p-6 bg-white shadow rounded-xl"><img src="./uthan.jpg"></div>
+      <div class="p-6 bg-white shadow rounded-xl"><img src="./watch.jpg"></div>
+    </div>
+
+    <div class="text-center">
+      <button class="px-8 py-3 rounded-full bg-[#872BFF] text-white font-semibold hover:bg-white hover:text-black border border-[#ff00b7] transition">
+      <a href="./birthday.html" target="_blank">  Explore More</a>
+      </button>
+    </div>
+
+  </div>
+</section> -->
+
+<!-- ================= RESPONSIVE MEMORY GALLERY ================= -->
+
+<section class="memory-section">
+
+  <div class="container">
+
+    <!-- ===== Heading ===== -->
+
+    <div class="title-box">
+
+      <h4>MEMORY</h4>
+
+      <h2>
+        My Picture of Some Moments ✨
+      </h2>
+
+    </div>
+
+    <!-- ===== Gallery ===== -->
+
+    <div class="gallery">
+
+      <div class="card">
+        <img src="./optic.jpg" alt="">
+        <div class="overlay">Beautiful Memory 🌸</div>
+      </div>
+
+      <div class="card">
+        <img src="./shelloun.jpg" alt="">
+        <div class="overlay">Golden Time ✨</div>
+      </div>
+
+      <div class="card">
+        <img src="./college.jpg" alt="">
+        <div class="overlay">College Life 🎓</div>
+      </div>
+
+      <div class="card">
+        <img src="./tree.jpg" alt="">
+        <div class="overlay">Nature Mood 🌳</div>
+      </div>
+
+      <div class="card">
+        <img src="./panjabi.jpg" alt="">
+        <div class="overlay">Traditional Look 🖤</div>
+      </div>
+
+      <div class="card">
+        <img src="./road musk.jpg" alt="">
+        <div class="overlay">Road Moment 🚗</div>
+      </div>
+
+      <div class="card">
+        <img src="./uthan.jpg" alt="">
+        <div class="overlay">Village Vibes 🌿</div>
+      </div>
+
+      <div class="card">
+        <img src="./watch.jpg" alt="">
+        <div class="overlay">Timeless ⌚</div>
+      </div>
+
+
+        <div class="card">
+        <img src="./black.jpg" alt="">
+        <div class="overlay">Timeless ⌚</div>
+      </div>
+
+
+        <div class="card">
+        <img src="./red.jpg" alt="">
+        <div class="overlay">Timeless ⌚</div>
+      </div>
+
+    </div>
+
+    <!-- ===== Button ===== -->
+
+    <div class="btn-box">
+
+      <a href="./birthday.html"
+      target="_blank"
+      class="explore-btn">
+
+      Explore More 🚀
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= LIGHTBOX ================= -->
+
+<div class="lightbox" id="lightbox">
+
+  <span class="close-btn">&times;</span>
+
+  <img id="lightbox-img" src="" alt="">
+
+</div>
+
+<style>
+
+/* ===== FONT ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+
+  font-family:'Poppins',sans-serif;
+
+  background:#FFFFFF;
+
+  overflow-x:hidden;
+}
+
+/* ===== SECTION ===== */
+
+.memory-section{
+
+  position:relative;
+
+  padding:
+  clamp(60px,8vw,100px)
+  clamp(12px,3vw,25px);
+
+  background:
+  radial-gradient(circle at top,
+  #18002f,
+  #090011,
+  #000);
+
+  overflow:hidden;
+}
+
+/* ===== CONTAINER ===== */
+
+.container{
+
+  width:100%;
+
+  max-width:1350px;
+
+  margin:auto;
+}
+
+/* ===== TITLE ===== */
+
+.title-box{
+
+  text-align:center;
+
+  margin-bottom:
+  clamp(40px,6vw,80px);
+}
+
+.title-box h4{
+
+  color:#ff00b7;
+
+  font-size:
+  clamp(0.8rem,2vw,1rem);
+
+  letter-spacing:6px;
+
+  margin-bottom:15px;
+
+  font-weight:700;
+}
+
+.title-box h2{
+
+  color:#00FF48;
+
+  font-size:
+  clamp(1.8rem,6vw,4rem);
+
+  line-height:1.3;
+
+  font-weight:700;
+}
+
+/* ===== GALLERY ===== */
+
+.gallery{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(220px,1fr));
+
+  gap:
+  clamp(15px,3vw,30px);
+}
+
+/* ===== CARD ===== */
+
+.card{
+
+  position:relative;
+
+  border-radius:25px;
+
+  overflow:hidden;
+
+  cursor:pointer;
+
+  transition:0.5s ease;
+
+  background:
+  rgba(255,255,255,0.05);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  backdrop-filter:blur(15px);
+
+  box-shadow:
+  0 10px 25px rgba(0,0,0,0.35);
+
+  min-height:250px;
+}
+
+/* ===== IMAGE ===== */
+
+.card img{
+
+  width:100%;
+
+  height:100%;
+
+  min-height:250px;
+
+  max-height:340px;
+
+  object-fit:cover;
+
+  display:block;
+
+  transition:0.6s;
+}
+
+/* ===== HOVER ===== */
+
+.card:hover{
+
+  transform:
+  translateY(-10px)
+  scale(1.02);
+
+  box-shadow:
+  0 20px 40px rgba(255,0,183,0.25);
+}
+
+.card:hover img{
+
+  transform:scale(1.1);
+}
+
+/* ===== OVERLAY ===== */
+
+.overlay{
+
+  position:absolute;
+
+  inset:0;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:flex-end;
+
+  padding:25px;
+
+  background:
+  linear-gradient(
+  to top,
+  rgba(0,0,0,0.92),
+  rgba(0,0,0,0.1)
+  );
+
+  color:white;
+
+  font-size:
+  clamp(0.9rem,2vw,1.1rem);
+
+  font-weight:600;
+
+  opacity:0;
+
+  transition:0.5s;
+}
+
+.card:hover .overlay{
+
+  opacity:1;
+}
+
+/* ===== GLOW EFFECT ===== */
+
+.card::before{
+
+  content:"";
+
+  position:absolute;
+
+  width:180px;
+  height:180px;
+
+  background:
+  radial-gradient(
+  rgba(255,0,183,0.7),
+  transparent
+  );
+
+  top:-60px;
+  left:-60px;
+
+  opacity:0;
+
+  transition:0.5s;
+}
+
+.card:hover::before{
+
+  opacity:0.4;
+}
+
+/* ===== BUTTON ===== */
+
+.btn-box{
+
+  text-align:center;
+
+  margin-top:
+  clamp(40px,6vw,70px);
+}
+
+.explore-btn{
+
+  display:inline-flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  gap:10px;
+
+  text-decoration:none;
+
+  padding:
+  15px 40px;
+
+  border-radius:60px;
+
+  font-size:
+  clamp(0.9rem,2vw,1rem);
+
+  color:white;
+
+  font-weight:600;
+
+  background:
+  linear-gradient(
+  90deg,
+  #872BFF,
+  #ff00b7,
+  #00FF48
+  );
+
+  background-size:300%;
+
+  animation:gradientMove 5s linear infinite;
+
+  transition:0.5s;
+
+  box-shadow:
+  0 10px 30px rgba(255,0,183,0.3);
+}
+
+.explore-btn:hover{
+
+  transform:scale(1.07);
+
+  box-shadow:
+  0 0 20px #ff00b7,
+  0 0 40px #872BFF;
+}
+
+@keyframes gradientMove{
+
+  100%{
+    background-position:300%;
+  }
+}
+
+/* ===== LIGHTBOX ===== */
+
+.lightbox{
+
+  position:fixed;
+
+  inset:0;
+
+  background:rgba(0,0,0,0.96);
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  opacity:0;
+
+  visibility:hidden;
+
+  transition:0.4s ease;
+
+  z-index:9999;
+
+  padding:20px;
+}
+
+.lightbox.active{
+
+  opacity:1;
+
+  visibility:visible;
+}
+
+.lightbox img{
+
+  width:auto;
+
+  max-width:95%;
+
+  max-height:85vh;
+
+  border-radius:20px;
+
+  animation:zoomIn 0.4s ease;
+}
+
+@keyframes zoomIn{
+
+  from{
+    transform:scale(0.7);
+    opacity:0;
+  }
+
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+/* ===== CLOSE ===== */
+
+.close-btn{
+
+  position:absolute;
+
+  top:15px;
+
+  right:25px;
+
+  color:white;
+
+  font-size:
+  clamp(35px,5vw,50px);
+
+  cursor:pointer;
+
+  z-index:10000;
+}
+
+/* ===== TABLET ===== */
+
+@media(max-width:768px){
+
+  .gallery{
+
+    grid-template-columns:
+    repeat(2,1fr);
+  }
+
+  .card img{
+
+    min-height:220px;
+  }
+
+  .overlay{
+
+    opacity:1;
+
+    background:
+    linear-gradient(
+    to top,
+    rgba(0,0,0,0.8),
+    transparent
+    );
+  }
+
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:540px){
+
+  .gallery{
+
+    grid-template-columns:1fr;
+  }
+
+  .card{
+
+    border-radius:20px;
+  }
+
+  .card img{
+
+    min-height:280px;
+
+    max-height:380px;
+  }
+
+  .explore-btn{
+
+    width:100%;
+  }
+
+}
+
+/* ===== SMALL DEVICES ===== */
+
+@media(max-width:340px){
+
+  .title-box h2{
+
+    font-size:1.5rem;
+  }
+
+  .overlay{
+
+    font-size:0.85rem;
+  }
+
+}
+
+</style>
+
+<script>
+
+/* ===== LIGHTBOX ===== */
+
+const cards =
+document.querySelectorAll(".card");
+
+const lightbox =
+document.getElementById("lightbox");
+
+const lightboxImg =
+document.getElementById("lightbox-img");
+
+const closeBtn =
+document.querySelector(".close-btn");
+
+/* ===== OPEN ===== */
+
+cards.forEach(card=>{
+
+  card.addEventListener("click",()=>{
+
+    const img =
+    card.querySelector("img");
+
+    lightbox.classList.add("active");
+
+    lightboxImg.src = img.src;
+
+  });
+
+});
+
+/* ===== CLOSE ===== */
+
+closeBtn.addEventListener("click",()=>{
+
+  lightbox.classList.remove("active");
+
+});
+
+lightbox.addEventListener("click",(e)=>{
+
+  if(e.target === lightbox){
+
+    lightbox.classList.remove("active");
+  }
+
+});
+
+/* ===== ESC KEY ===== */
+
+document.addEventListener("keydown",(e)=>{
+
+  if(e.key === "Escape"){
+
+    lightbox.classList.remove("active");
+  }
+
+});
+
+/* ===== TOUCH EFFECT ===== */
+
+cards.forEach(card=>{
+
+  card.addEventListener("touchstart",()=>{
+
+    card.style.transform =
+    "scale(0.97)";
+
+  });
+
+  card.addEventListener("touchend",()=>{
+
+    card.style.transform =
+    "scale(1)";
+  });
+
+});
+
+/* ===== CURSOR GLOW ===== */
+
+if(window.innerWidth > 768){
+
+document.addEventListener(
+"mousemove",(e)=>{
+
+  const glow =
+  document.createElement("div");
+
+  glow.style.position="fixed";
+
+  glow.style.left=
+  e.clientX+"px";
+
+  glow.style.top=
+  e.clientY+"px";
+
+  glow.style.width="10px";
+
+  glow.style.height="10px";
+
+  glow.style.borderRadius="50%";
+
+  glow.style.pointerEvents="none";
+
+  glow.style.background=
+  `hsl(${Math.random()*360},100%,65%)`;
+
+  glow.style.boxShadow=
+  `0 0 20px hsl(${Math.random()*360},100%,65%)`;
+
+  glow.style.transform=
+  "translate(-50%,-50%)";
+
+  glow.style.zIndex="99999";
+
+  document.body.appendChild(glow);
+
+  setTimeout(()=>{
+    glow.remove();
+  },250);
+
+});
+
+}
+
+</script>
+
+
+
+
+<!-- date, time -->
+
+<script>
+  function updateNavDateTime() {
+
+    const now = new Date();
+
+    const options = {
+      weekday: 'short',
+      month: 'short',
+      day: 'numeric',
+      year: 'numeric'
+    };
+
+    const date = now.toLocaleDateString('en-US', options);
+
+    const time = now.toLocaleTimeString();
+
+    document.getElementById("navDateTime").innerHTML =
+      `${date} | ${time}`;
+  }
+
+  setInterval(updateNavDateTime, 1000);
+
+  updateNavDateTime();
+</script>
+
+<!-- ================= CAROUSEL SECTION ================= -->
+<section class="py-20 bg-[#FFFEFA] ">
+  <div class="h-10/10 max-w-3xl mx-auto px-5 ">
+
+    <!-- Heading -->
+    <div class="text-center mb-10">
+      <h4 class="text-[#ff00b7] font-bold tracking-widest mb-2">
+        GALLERY
+      </h4>
+
+      <h2 class="text-3xl text-[#00FCF8] sm:text-4xl font-bold">
+        My Moments
+      </h2>
+    </div>
+
+    <!-- Carousel Container -->
+    <div class="relative overflow-hidden rounded-2xl shadow-lg ">
+
+      <!-- Slides -->
+      <div id="carousel"
+        class="flex transition-transform duration-700 ease-in-out ">
+
+        <img src="./black.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./ariyan.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./hade-down.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./in-room.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel h-9/10 Carousel">
+
+        <img src="./twin-1.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./station.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./twin-2.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./dressin-tabil.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./shop.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+
+        <img src="./naked.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./bas-bagan.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./bagan.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./sunglass.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./cap.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./dressin-tabil.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./red.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./watch.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./white.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+        <img src="./college.jpg"
+          class="w-full flex-shrink-0 object-cover Carousel">
+      </div>
+
+      <!-- Previous Button -->
+      <button onclick="prevSlide()"
+        class="absolute left-4 top-1/2 -translate-y-1/2 bg-black/50 text-white px-4 py-2 rounded-full hover:bg-black">
+        ‹
+      </button>
+
+      <!-- Next Button -->
+      <button onclick="nextSlide()"
+        class="absolute right-4 top-1/2 -translate-y-1/2 bg-black/50 text-white px-4 py-2 rounded-full hover:bg-black">
+        ›
+      </button>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+  let index = 0;
+
+  const carousel = document.getElementById("carousel");
+  const slides = carousel.children.length;
+
+  function updateCarousel() {
+    carousel.style.transform =
+      `translateX(-${index * 100}%)`;
+  }
+
+  function nextSlide() {
+    index = (index + 1) % slides;
+    updateCarousel();
+  }
+
+  function prevSlide() {
+    index = (index - 1 + slides) % slides;
+    updateCarousel();
+  }
+
+  // Auto Slide
+  setInterval(() => {
+    nextSlide();
+  }, 3000);
+</script>
+
+
+
+<!--  -->
+
+
+
+<!-- ================= inspiaration ================= -->
+
+
+<!-- ================= ........ ================= -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <div class="text-center mb-14">
+      <h4 class="text-[#ff00b7] font-bold tracking-widest mb-3">Tayan</h4>
+      <h2 class="text-3xl text-[#0084FF] sm:text-4xl font-bold">Videos</h2>
+    </div>
+
+    <!-- Project Card -->
+    <div class="flex flex-col lg:flex-row gap-10 items-center border border-[#ff00b7] rounded-2xl p-8 mb-12 text-center items-center justify-center">
+    
+
+        <video class="soft-video w-full lg:w-1/4 rounded-xl" width="320" controls class="w-full lg:w-1/4 rounded-xl  " width="320" height="" controls>
+  <source src="./video_bird.mp4" type="video/mp4">
+  <!-- <source src="movie.ogg" type="video/ogg"> -->
+</video>
+
+<div>
+        <h3 class="text-3xl text-[#FF0073] font-bold mb-3">Birthday boy</Legend></h3>
+        <p class="text-gray-500 mb-3">legend</p>
+        <p class="text-gray-600 mb-6">
+         Nights without Free Fire kill me.😮‍💨
+                <br>  My Life My Rule ❤️‍🩹
+                 <br> Game Lover🫣
+               <br> 0󰣐　0󰤖　0󰤗　0󰤘　0󰤭　
+
+                      <br>   🚭⚔️
+
+        </p>
+        <button class="px-6 py-3 rounded-full bg-[#872BFF] text-white font-semibold hover:bg-white hover:text-black border border-[#ff00b7] transition">
+         <a href="./surprice.html" target="_blank">See More</a> 
+        </button>
+</div>
+
+<!-- <video class="soft-video w-full lg:w-1/2 rounded-xl" controls class="w-full lg:w-1/2 rounded-xl  "  controls>
+  <source src="./Video Project inspire-2 4.mp4" type="video/mp4">
+  <source src="movie.ogg" type="video/ogg">
+</video> -->
+
+
+
+<!-- Premium Facebook Video Section -->
+<div class="w-full lg:w-1/2 group overflow-hidden rounded-2xl transition-all duration-500 hover:scale-[1.02] hover:shadow-2xl">
+
+  <!-- Responsive Video Wrapper -->
+  <div class="relative w-full aspect-video overflow-hidden rounded-2xl">
+
+    <iframe
+      class="absolute top-0 left-0 w-full h-full rounded-2xl transition-transform duration-500 group-hover:scale-105"
+
+      src="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1017028040899997%2F&show_text=false&width=560&t=0"
+
+      style="border:none;overflow:hidden"
+
+      scrolling="no"
+
+      frameborder="0"
+
+      allowfullscreen="true"
+
+      allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
+    </iframe>
+
+  </div>
+
+</div>
+
+
+
+
+    </div>
+
+  </div>
+
+
+
+  <!-- js -->
+<!-- JS -->
+<script>
+
+  const videos = document.querySelectorAll(".soft-video");
+
+  videos.forEach(video => {
+
+    video.addEventListener("mouseenter", () => {
+
+      video.style.transform = "scale(1.03)";
+      video.style.boxShadow = "0 15px 40px rgba(255, 0, 183, 0.25)";
+      video.style.filter = "brightness(1.05)";
+      video.style.transition = "all .45s ease";
+
+    });
+
+    video.addEventListener("mouseleave", () => {
+
+      video.style.transform = "scale(1)";
+      video.style.boxShadow = "0 0 0 rgba(0,0,0,0)";
+      video.style.filter = "brightness(1)";
+      
+    });
+
+  });
+
+</script>
+  <!--  -->
+</section>
+
+
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="py-20 bg-[#FFFEFA] overflow-hidden">
+
+  <div class="max-w-xl mx-auto px-4">
+
+    <!-- Heading -->
+    <div class="text-center mb-10 contact-animate">
+
+      <h4 class="text-[#ff00b7] font-bold tracking-[6px] mb-2 animate-pulse">
+        CONTACT
+      </h4>
+
+      <h2 class="text-3xl text-[#93FF05] font-bold mb-3">
+        Get in Touch
+      </h2>
+
+      <p class="text-[#6D05FF] mt-2">
+        Feel free to send me a message
+      </p>
+
+    </div>
+
+    <!-- Form -->
+    <form id="contactForm"
+      class="relative bg-white/80 backdrop-blur-xl p-8 rounded-3xl
+             shadow-[0_0_40px_rgba(194,0,247,0.2)]
+             border border-[#ff00b733]
+             space-y-5
+             overflow-hidden
+             contact-animate">
+
+      <!-- Glow -->
+      <div class="absolute -top-20 -left-20 w-52 h-52 bg-pink-500/20 rounded-full blur-3xl"></div>
+      <div class="absolute -bottom-20 -right-20 w-52 h-52 bg-purple-500/20 rounded-full blur-3xl"></div>
+
+      <!-- Name -->
+      <div class="relative z-10">
+        <input 
+          type="text" 
+          placeholder="Your Name"
+          class="input-style"
+          required>
+      </div>
+
+      <!-- Email -->
+      <div class="relative z-10">
+        <input 
+          type="email" 
+          placeholder="Your Email"
+          class="input-style"
+          required>
+      </div>
+
+      <!-- Message -->
+      <div class="relative z-10">
+        <textarea 
+          rows="4"
+          placeholder="Your Message"
+          class="input-style resize-none"
+          required></textarea>
+      </div>
+
+      <!-- Send Button -->
+      <button 
+        type="submit"
+        class="btn-style relative z-10">
+
+        <span class="relative z-10">Send Message 🚀</span>
+
+      </button>
+
+      <!-- Reset -->
+      <button 
+        type="reset"
+        class="btn-style relative z-10 bg-[#6A14DA] hover:bg-[#ff00b7]">
+
+        <span class="relative z-10">Reset ✨</span>
+
+      </button>
+
+      <!-- Success Message -->
+      <p id="successMsg"
+        class="hidden text-center text-[#00C853] font-semibold relative z-10">
+        Message Sent Successfully 💌
+      </p>
+
+    </form>
+
+  </div>
+
+</section>
+
+<!-- JS -->
+<script>
+
+  const form = document.getElementById("contactForm");
+  const successMsg = document.getElementById("successMsg");
+
+  form.addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    // Button Animation
+    const btn = form.querySelector("button[type='submit']");
+    btn.innerHTML = "Sending... ⏳";
+
+    setTimeout(() => {
+
+      btn.innerHTML = "Message Sent ✅";
+
+      successMsg.classList.remove("hidden");
+
+      // Redirect
+      window.open(
+        "https://www.facebook.com/profile.php?id=61590056120933",
+        "_blank"
+      );
+
+      form.reset();
+
+      setTimeout(() => {
+
+        successMsg.classList.add("hidden");
+        btn.innerHTML = "Send Message 🚀";
+
+      }, 3000);
+
+    }, 1800);
+
+  });
+
+</script>
+
+<!-- CSS -->
+<style>
+
+  /* Input Style */
+  .input-style{
+    width:100%;
+    border:2px solid transparent;
+    background:#fff;
+    border-radius:18px;
+    padding:14px 18px;
+    transition:.4s ease;
+    outline:none;
+    box-shadow:0 4px 15px rgba(0,0,0,0.05);
+  }
+
+  .input-style:focus{
+    border-color:#ff00b7;
+    transform:translateY(-2px);
+    box-shadow:0 0 25px rgba(255,0,183,.25);
+  }
+
+  /* Buttons */
+  .btn-style{
+    width:100%;
+    padding:14px;
+    border-radius:999px;
+    background:#c200f7;
+    color:#fff;
+    font-weight:600;
+    transition:.4s ease;
+    overflow:hidden;
+    position:relative;
+  }
+
+  .btn-style::before{
+    content:'';
+    position:absolute;
+    top:0;
+    left:-100%;
+    width:100%;
+    height:100%;
+    background:linear-gradient(
+      120deg,
+      transparent,
+      rgba(255,255,255,.4),
+      transparent
+    );
+    transition:.6s;
+  }
+
+  .btn-style:hover::before{
+    left:100%;
+  }
+
+  .btn-style:hover{
+    transform:translateY(-4px) scale(1.02);
+    box-shadow:0 12px 30px rgba(194,0,247,.35);
+  }
+
+  /* Entrance Animation */
+  .contact-animate{
+    animation:fadeUp 1s ease;
+  }
+
+  @keyframes fadeUp{
+    from{
+      opacity:0;
+      transform:translateY(40px);
+    }
+    to{
+      opacity:1;
+      transform:translateY(0);
+    }
+  }
+
+</style>
+<!--  -->
+
+
+
+
+
+<!-- ================= last video ================= -->
+<section class="bg-[url('asset/Hero-bg.png')] bg-cover bg-center py-16">
+  
+  <div class="max-w-7xl mx-auto px-4">
+    
+    <!-- Video Container -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+
+      <!-- Video 1 -->
+      <!-- <div class="group overflow-hidden rounded-3xl shadow-2xl 
+                  transform transition duration-500 hover:scale-105 hover:rotate-1">
+        
+        <video 
+          class="w-full h-[250px] sm:h-[320px] md:h-[380px] lg:h-[420px] 
+                 object-cover rounded-3xl"
+          controls>
+          
+          <source src="./inspire.mp4" type="video/mp4">
+        </video>
+
+      </div> -->
+
+      <!--  -->
+
+
+<iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F941352162205349%2F&show_text=false&width=214&t=0" width="230" height="450" class="group overflow-hidden rounded-3xl shadow-2xl 
+                  transform transition duration-500 hover:scale-105 hover:-rotate-1  h-[250px] sm:h-[350px] md:h-[400px] lg:h-[450px] 
+                 object-cover rounded-3xl" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share" allowFullScreen="true"></iframe>
+
+
+
+
+<!--  -->
+
+      <!-- Video 2 -->
+      <div class="group overflow-hidden rounded-3xl shadow-2xl 
+                  transform transition duration-500 hover:scale-105 hover:-rotate-1">
+        
+        <video 
+          class="w-full h-[250px] sm:h-[320px] md:h-[380px] lg:h-[420px] 
+                 object-cover rounded-3xl"
+          controls>
+          
+          <source src="./oshan.mp4" type="video/mp4">
+        </video>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+<!-- ================= MAP SECTION ================= -->
+<section class="py-16 bg-[#FFFEFA] overflow-hidden">
+
+  <div class="max-w-6xl mx-auto px-4">
+
+    <!-- Heading -->
+    <div 
+      class="text-center mb-10 animate-fadeUp"
+      data-aos="fade-up">
+
+      <h2 class="text-3xl text-[#ff00b7] font-bold tracking-widest mb-2 
+                 drop-shadow-lg animate-pulse">
+        LOCATION
+      </h2>
+
+      <h3 class="text-[#AEFF00] sm:text-3xl font-bold tracking-wide">
+        Gopalganj
+      </h3>
+
+    </div>
+
+    <!-- Map Card -->
+    <div class="flex justify-center">
+
+      <div 
+        class="group relative w-full max-w-4xl rounded-3xl overflow-hidden
+               shadow-[0_0_40px_rgba(255,0,183,0.35)]
+               border border-[#ff00b7]
+               transform transition-all duration-700
+               hover:scale-[1.02] hover:shadow-[0_0_60px_rgba(174,255,0,0.5)]">
+
+        <!-- Animated Glow -->
+        <div class="absolute inset-0 bg-gradient-to-r 
+                    from-[#ff00b733] via-transparent to-[#AEFF0033]
+                    opacity-0 group-hover:opacity-100
+                    transition duration-700 z-10 pointer-events-none">
+        </div>
+
+        <!-- Map -->
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d58762.29226347982!2d89.778016246174!3d23.00014193196608!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ffc29c3b07af57%3A0x1b95b14d7eebbcd1!2sGopalganj!5e0!3m2!1sen!2sbd!4v1778919435196!5m2!1sen!2sbd"
+          
+          class="w-full h-[300px] sm:h-[400px] lg:h-[500px]
+                 transition duration-700 group-hover:scale-105"
+          
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- AOS Animation Library -->
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css"/>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script>
+  AOS.init({
+    duration: 1200,
+    once: true,
+  });
+</script>
+
+<style>
+  /* Fade Up Animation */
+  .animate-fadeUp{
+    animation: fadeUp 1.2s ease;
+  }
+
+  @keyframes fadeUp{
+    from{
+      opacity:0;
+      transform: translateY(50px);
+    }
+    to{
+      opacity:1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+
+
+
+<script>
+
+/* Floating Emojis */
+const emojis = ["🎉","🎊","🎂","✨","🎆","🎇","💖","🥳"];
+
+for(let i=0;i<30;i++){
+
+  const span = document.createElement("span");
+
+  span.classList.add("floating");
+
+  span.innerHTML = emojis[Math.floor(Math.random()*emojis.length)];
+
+  span.style.left = Math.random()*100 + "vw";
+
+  span.style.animationDuration =
+    (Math.random()*5 + 4) + "s";
+
+  span.style.fontSize =
+    (Math.random()*25 + 20) + "px";
+
+  document.body.appendChild(span);
+}
+
+/* Interactive Mouse Glow */
+document.addEventListener("mousemove",(e)=>{
+
+  const glow = document.createElement("div");
+
+  glow.style.position="fixed";
+  glow.style.left=e.clientX+"px";
+  glow.style.top=e.clientY+"px";
+  glow.style.width="15px";
+  glow.style.height="15px";
+  glow.style.borderRadius="50%";
+  glow.style.pointerEvents="none";
+  glow.style.background="rgba(155,255,33,0.8)";
+  glow.style.boxShadow="0 0 20px #9BFF21";
+  glow.style.transform="translate(-50%,-50%)";
+  glow.style.zIndex="999";
+
+  document.body.appendChild(glow);
+
+  setTimeout(()=>{
+    glow.remove();
+  },300);
+
+});
+
+</script>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="relative bg-[#540170] text-white overflow-hidden">
+
+  <!-- Animated Background Glow -->
+  <div class="absolute inset-0 opacity-20">
+    <div class="absolute w-72 h-72 bg-pink-500 rounded-full blur-3xl top-0 left-0 animate-blob"></div>
+    <div class="absolute w-72 h-72 bg-purple-500 rounded-full blur-3xl bottom-0 right-0 animate-blob animation-delay-2000"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-4 py-12 z-10">
+
+    <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+
+      <!-- Left -->
+      <p class="text-sm text-gray-300 text-center md:text-left fade-in">
+        © 2026 Tasif Tayan (🐰). All rights reserved.
+      </p>
+
+      <!-- Center -->
+      <p class="text-sm text-gray-300 text-center fade-in delay-200">
+        Thanks for scrolling. Appreciate your visit.
+      </p>
+
+      <!-- Live Date & Time -->
+      <p id="datetime"
+        class="text-sm text-[#AEFF00] font-semibold text-center fade-in delay-500">
+      </p>
+
+      <!-- Right : Social Media -->
+      <div class="flex items-center justify-center gap-5 fade-in delay-700">
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com/tasif.tayan"
+          target="_blank"
+          class="social-btn">
+          <i class="fa-brands fa-facebook-f text-lg"></i>
+        </a>
+
+        <!-- TikTok -->
+        <a href="https://www.tiktok.com/@picci.tayan__345?_r=1&_t=ZS-96MZUgAYV9R"
+          target="_blank"
+          class="social-btn">
+          <i class="fa-brands fa-tiktok text-lg"></i>
+        </a>
+
+        <!-- Facebook Page -->
+        <a href="https://www.facebook.com/TasifTayanCreation"
+          target="_blank"
+          class="social-btn">
+          <i class="fa-brands fa-square-facebook text-lg"></i>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://youtube.com/@tasif-pro1?si=IapEo8kBIyFwzF9u"
+          target="_blank"
+          class="social-btn">
+          <i class="fa-brands fa-youtube text-lg"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- JS -->
+<script>
+
+  // Live Date & Time
+  function updateDateTime() {
+    const now = new Date();
+
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric'
+    };
+
+    const date = now.toLocaleDateString('en-US', options);
+    const time = now.toLocaleTimeString();
+
+    document.getElementById('datetime').innerHTML =
+      `${date} • ${time}`;
+  }
+
+  setInterval(updateDateTime, 1000);
+  updateDateTime();
+
+</script>
+
+<!-- Custom CSS -->
+<style>
+
+  /* Social Button */
+  .social-btn{
+    width: 48px;
+    height: 48px;
+    border-radius: 9999px;
+    background: rgba(255,255,255,0.08);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    transition: all .4s ease;
+    position: relative;
+    overflow:hidden;
+    backdrop-filter: blur(10px);
+  }
+
+  .social-btn::before{
+    content:'';
+    position:absolute;
+    width:0%;
+    height:0%;
+    background:#ff00b7;
+    border-radius:50%;
+    transition:.5s;
+    z-index:0;
+  }
+
+  .social-btn:hover::before{
+    width:180%;
+    height:180%;
+  }
+
+  .social-btn i{
+    position:relative;
+    z-index:1;
+  }
+
+  .social-btn:hover{
+    transform: translateY(-8px) scale(1.1) rotate(6deg);
+    box-shadow:0 0 25px rgba(255,0,183,0.7);
+  }
+
+  /* Fade Animation */
+  .fade-in{
+    animation: fadeUp 1s ease forwards;
+    opacity:0;
+  }
+
+  .delay-200{
+    animation-delay:.2s;
+  }
+
+  .delay-500{
+    animation-delay:.5s;
+  }
+
+  .delay-700{
+    animation-delay:.7s;
+  }
+
+  @keyframes fadeUp{
+    from{
+      opacity:0;
+      transform:translateY(30px);
+    }
+    to{
+      opacity:1;
+      transform:translateY(0);
+    }
+  }
+
+  /* Blob Animation */
+  .animate-blob{
+    animation: blob 8s infinite ease-in-out;
+  }
+
+  .animation-delay-2000{
+    animation-delay:2s;
+  }
+
+  @keyframes blob{
+    0%{
+      transform: translate(0px,0px) scale(1);
+    }
+    33%{
+      transform: translate(30px,-50px) scale(1.1);
+    }
+    66%{
+      transform: translate(-20px,20px) scale(.9);
+    }
+    100%{
+      transform: translate(0px,0px) scale(1);
+    }
+  }
+
+</style>
+
+<!--  -->
+
+<script>
+  function updateDateTime() {
+
+    const now = new Date();
+
+    const options = {
+      weekday: 'long',
+      year: 'numeric',
+      month: 'long',
+      day: 'numeric'
+    };
+
+    const date = now.toLocaleDateString('en-US', options);
+
+    const time = now.toLocaleTimeString();
+
+    document.getElementById("datetime").innerHTML =
+      `${date} | ${time}`;
+  }
+
+  setInterval(updateDateTime, 1000);
+
+  updateDateTime();
+</script>
+
+<script src="main.js"></script>
+
+
+<!--  -->
+
+
+
+
+
+<!-- <script>
+
+/* Generate Stars */
+for(let i=0;i<120;i++){
+
+  const star=document.createElement("div");
+
+  star.className="star";
+
+  star.style.left=Math.random()*100+"vw";
+
+  star.style.top=Math.random()*100+"vh";
+
+  star.style.animationDuration=
+  (Math.random()*3+2)+"s";
+
+  star.style.opacity=Math.random();
+
+  document.body.appendChild(star);
+}
+
+/* Generate Animated Rings */
+for(let i=0;i<8;i++){
+
+  const ring=document.createElement("div");
+
+  ring.className="ring";
+
+  const size=Math.random()*300+100;
+
+  ring.style.width=size+"px";
+  ring.style.height=size+"px";
+
+  ring.style.left=Math.random()*100+"vw";
+  ring.style.top=Math.random()*100+"vh";
+
+  ring.style.animationDuration=
+  (Math.random()*8+6)+"s";
+
+  document.body.appendChild(ring);
+}
+
+/* Interactive Glow Cursor */
+document.addEventListener("mousemove",(e)=>{
+
+  const dot=document.createElement("div");
+
+  dot.style.position="fixed";
+  dot.style.left=e.clientX+"px";
+  dot.style.top=e.clientY+"px";
+
+  dot.style.width="12px";
+  dot.style.height="12px";
+
+  dot.style.borderRadius="50%";
+
+  dot.style.pointerEvents="none";
+
+  dot.style.background=
+  `hsl(${Math.random()*360},100%,60%)`;
+
+  dot.style.boxShadow=
+  `0 0 20px hsl(${Math.random()*360},100%,60%)`;
+
+  dot.style.transform="translate(-50%,-50%)";
+
+  dot.style.zIndex="9999";
+
+  document.body.appendChild(dot);
+
+  setTimeout(()=>{
+    dot.remove();
+  },400);
+
+});
+
+</script> -->
+
+
+</body>
+<!--  -->
+</html>
+
+
+
+
+
+
+
